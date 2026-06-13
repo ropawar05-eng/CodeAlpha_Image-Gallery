@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Interactive Image Gallery</h1>
+    </header>
+
+    <main>
+        <section class="filter-container" aria-label="Gallery Filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+        </section>
+
+        <section class="gallery-grid" aria-label="Photo Gallery">
+            <div class="gallery-item" data-category="nature" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Forest Pathway">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500&auto=format&fit=crop&q=60" alt="Sunlight streaming through a dense green forest pathway">
+                <div class="item-overlay"><span>Nature</span></div>
+            </div>
+            <div class="gallery-item" data-category="architecture" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Modern Skyscraper">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&auto=format&fit=crop&q=60" alt="Low angle shot of a glass and steel modern skyscraper pointing into the sky">
+                <div class="item-overlay"><span>Architecture</span></div>
+            </div>
+            <div class="gallery-item" data-category="animals" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Red Fox">
+                <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=500&auto=format&fit=crop&q=60" alt="A fluffy red fox sitting peacefully in a field">
+                <div class="item-overlay"><span>Animals</span></div>
+            </div>
+            <div class="gallery-item" data-category="nature" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Misty Mountains">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500&auto=format&fit=crop&q=60" alt="Layered mountain peaks covered in thick morning mist">
+                <div class="item-overlay"><span>Nature</span></div>
+            </div>
+            <div class="gallery-item" data-category="architecture" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Classical Arches">
+                <img src="https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=500&auto=format&fit=crop&q=60" alt="Ancient European brick courtyard showing elegant symmetrical arches">
+                <div class="item-overlay"><span>Architecture</span></div>
+            </div>
+            <div class="gallery-item" data-category="animals" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View Majestic Lion">
+                <img src="https://images.unsplash.com/photo-1614027164847-1b2809eb7b9b?w=500&auto=format&fit=crop&q=60" alt="Close up portrait of a male lion looking intensely forward">
+                <div class="item-overlay"><span>Animals</span></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-hidden="true" aria-label="Image Viewer Grid">
+        <button class="close-btn" aria-label="Close Lightbox">&times;</button>
+        <button class="nav-btn prev-btn" aria-label="Previous Image">&#10094;</button>
+        
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <div id="lightbox-caption" class="caption"></div>
+        </div>
+        
+        <button class="nav-btn next-btn" aria-label="Next Image">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
